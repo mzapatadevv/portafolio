@@ -2,9 +2,23 @@
     "name": "portafolio",
     "version": "1.0.0",
     "scripts": {
-      "build": "pug src/index.pug --out dist"
+        "build": "pug src/index.pug --out dist"
     },
-    "dependencies": {},
-    "devDependencies": {}
-  }
-  
+    "devDependencies": {
+        "gh-pages": "^6.3.0",
+        "pug-cli": "^1.0.0-alpha6"
+    },
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ZJ0880/portafolio.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/ZJ0880/portafolio/issues"
+    },
+    "homepage": "https://github.com/ZJ0880/portafolio#readme",
+    "description": ""
+}
