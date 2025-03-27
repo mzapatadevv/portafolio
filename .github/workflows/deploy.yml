@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - main  # Cambia a la rama principal si es diferente
+      - main  # Asegúrate de que esta es la rama correcta
 
 permissions:
   contents: write
@@ -25,7 +25,7 @@ jobs:
         run: npm install
 
       - name: 🏗️ Construir el proyecto
-        run: npm run build
+        run: npx pug src/index.pug --out dist
 
       - name: 🚀 Desplegar en GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
