@@ -24,6 +24,9 @@ jobs:
       - name: 📦 Instalar dependencias
         run: npm install
 
+      - name: 🏗️ Dar permisos de ejecución a Pug
+        run: chmod +x ./node_modules/.bin/pug
+
       - name: 🏗️ Construir el proyecto
         run: npx pug src/index.pug --out dist
 
