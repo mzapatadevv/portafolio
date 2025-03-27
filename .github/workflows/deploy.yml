@@ -1,0 +1,57 @@
+name: Deploy Website
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v3
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Instalar Pug CLI
+        run: npm install -g pug-cli
+
+      - name: Compilar Pug a HTML
+        run: pug src/index.pug --out dist
+
+      - name: Subir archivos compilados
+        uses: actions/upload-artifact@v4
+        with:
+          name: html-build
+          path: dist  
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Descargar artefactos del build
+        uses: actions/download-artifact@v4
+        with:
+          name: html-build
+          path: dist  
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v3
+
+      - name: Subir archivos a GitHub Pages
+        uses: actions/upload-pages-artifact@v2
+        with:
+          path: dist  
+
+      - name: Desplegar en GitHub Pages
+        uses: actions/deploy-pages@v2

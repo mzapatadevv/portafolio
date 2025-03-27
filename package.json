@@ -1,0 +1,10 @@
+{
+    "name": "portafolio",
+    "version": "1.0.0",
+    "scripts": {
+      "build": "pug src/index.pug --out dist"
+    },
+    "dependencies": {},
+    "devDependencies": {}
+  }
+  
