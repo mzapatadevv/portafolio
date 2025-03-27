@@ -28,7 +28,7 @@ jobs:
         run: chmod +x ./node_modules/.bin/pug
 
       - name: 🏗️ Construir el proyecto
-        run: npx pug src/index.pug --out dist
+        run: npx pug src/index.pug --out dist --pretty
 
       - name: 🚀 Desplegar en GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
