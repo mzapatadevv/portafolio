@@ -214,15 +214,16 @@ html.rm{scroll-behavior:auto}
 
 /* moon + forest: a nod to the first version of this portfolio */
 .hero{overflow:clip;padding-bottom:clamp(110px,14vw,190px)}
-.moon{position:absolute;top:15%;right:clamp(24px,9vw,140px);width:clamp(110px,15vw,210px);aspect-ratio:1;border-radius:50%;z-index:0;pointer-events:none;opacity:.92;
-  background:radial-gradient(circle at 30% 28%,#fbf8ee 0%,#e4dfcf 45%,#b7b09e 100%);
-  box-shadow:0 0 60px 8px rgba(232,121,169,.12),0 0 150px 34px rgba(139,124,246,.15)}
-.moon::before{content:"";position:absolute;inset:0;border-radius:50%;
-  background:radial-gradient(circle at 62% 34%,rgba(0,0,0,.10) 0 9%,transparent 10%),radial-gradient(circle at 36% 62%,rgba(0,0,0,.09) 0 13%,transparent 14%),radial-gradient(circle at 70% 72%,rgba(0,0,0,.08) 0 7%,transparent 8%),radial-gradient(circle at 22% 38%,rgba(0,0,0,.07) 0 6%,transparent 7%)}
+/* black-and-white portrait, colour on hover */
+.portrait{position:absolute;right:calc(var(--pad) * -1 + 1vw);bottom:0;height:min(94%,900px);aspect-ratio:9/16;z-index:0;margin:0;pointer-events:auto;
+  -webkit-mask-image:radial-gradient(ellipse 62% 58% at 46% 52%,#000 48%,transparent 100%);mask-image:radial-gradient(ellipse 62% 58% at 46% 52%,#000 48%,transparent 100%)}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.12) brightness(.82);transition:filter .9s ease}
+.portrait:hover img{filter:grayscale(0) contrast(1.05) brightness(.9)}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,transparent 38%);pointer-events:none}
+@media (max-width:860px){.portrait{right:-14vw;height:78%;opacity:.5}.portrait::after{background:linear-gradient(90deg,var(--bg) 0%,transparent 55%)}}
 .forest{position:absolute;left:calc(var(--pad) * -1);right:calc(var(--pad) * -1);bottom:0;height:clamp(110px,19vw,230px);z-index:0;pointer-events:none}
 .forest::before{content:"";position:absolute;inset:0;background:radial-gradient(62% 100% at 50% 100%,rgba(139,124,246,.24),rgba(232,121,169,.09) 48%,transparent 74%)}
 .forest svg{position:absolute;inset:0;width:100%;height:100%}
-@media (max-width:860px){.moon{top:12%;right:6%;opacity:.8}}
 
 /* intro loader */
 .loader{position:fixed;inset:0;z-index:200;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}

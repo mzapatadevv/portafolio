@@ -262,7 +262,7 @@
         .from('.top', { yPercent: -100, opacity: 0, duration: 1 })
         .from(hs.chars, { yPercent: 120, duration: 1.3, stagger: .03 }, .1)
         .fromTo(rest, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 1, stagger: .12 }, .5)
-        .from('.moon', { opacity: 0, scale: .6, duration: 2, ease: 'power3.out' }, 0)
+        .from('.portrait', { opacity: 0, scale: 1.08, duration: 2.2, ease: 'power3.out' }, 0)
         .from('.forest svg', { yPercent: 40, opacity: 0, duration: 1.6, ease: 'power3.out' }, .2);
     };
     let seen = null; try { seen = sessionStorage.getItem('seen'); } catch {}
@@ -272,7 +272,7 @@
     const heroScrub = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true };
     gsap.to('.hero h1', { yPercent: -10, ease: 'none', scrollTrigger: heroScrub });
     gsap.to('.hero-3d', { yPercent: -8, ease: 'none', scrollTrigger: heroScrub });
-    gsap.to('.moon', { yPercent: -70, ease: 'none', scrollTrigger: heroScrub });
+    gsap.to('.portrait', { yPercent: 8, ease: 'none', scrollTrigger: heroScrub });
     gsap.to('.f-back', { y: 22, ease: 'none', scrollTrigger: heroScrub });
     gsap.to('.f-front', { y: 52, ease: 'none', scrollTrigger: heroScrub });
 
