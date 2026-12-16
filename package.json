@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-miguel-zapata",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portafolio de Miguel Zapata: sitio estático con una función serverless para el formulario de contacto.",
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
