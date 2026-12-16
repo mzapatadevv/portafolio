@@ -20,6 +20,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Hide animated elements only when the motion libraries can run; always fall back to visible content.
+    (function(){var d=document.documentElement;d.classList.add('js');
+      if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('anim');setTimeout(function(){d.classList.remove('anim')},4000);}})();
+  </script>
+  <link rel="modulepreload" href="vendor/hero3d.js">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Miguel Zapata Jiménez","jobTitle":"Software Developer","url":"https://portafoliomzj.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Medellín","addressCountry":"CO"},"worksFor":{"@type":"Organization","name":"IAS Software"},"sameAs":["https://github.com/mzapatadevv","https://www.linkedin.com/in/miguel-zapata/"],"knowsAbout":["React","Remix","ASP.NET Core","Node.js","PostgreSQL","MongoDB","REST APIs"]}
   </script>
@@ -44,6 +50,7 @@
   <main id="contenido">
     <!-- HERO -->
     <section id="inicio" class="hero">
+      <div class="hero-3d" aria-hidden="true"><canvas id="scene"></canvas></div>
       <p class="kicker mono"><span class="live" aria-hidden="true"></span><span data-en="Medellín, Colombia · Open to opportunities">Medellín, Colombia · Abierto a nuevas oportunidades</span></p>
       <h1>Miguel <em>Zapata</em><br>Jiménez</h1>
       <p class="role" data-en="Software Developer. I build interfaces, APIs and business logic.">Software Developer. Construyo interfaces, APIs y lógica de negocio.</p>
@@ -57,6 +64,13 @@
         <a class="btn" href="#contacto" data-en="Get in touch">Contactar</a>
       </div>
     </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>React</span><span>Remix</span><span>ASP.NET Core</span><span>.NET 9</span><span>Node.js</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span>
+        <span>React</span><span>Remix</span><span>ASP.NET Core</span><span>.NET 9</span><span>Node.js</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span>
+      </div>
+    </div>
 
     <!-- ABOUT -->
     <section id="sobre-mi" class="block">
@@ -277,6 +291,11 @@
     <span>© 2026 Miguel Zapata Jiménez</span>
     <a href="#inicio" data-en="Back to top ↑">Volver arriba ↑</a>
   </footer>
+  <div class="cursor" aria-hidden="true"></div>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/SplitText.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
