@@ -273,6 +273,13 @@ html.lenis,html.lenis body{height:auto}
 .ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .ico.sm{width:34px;height:34px;border-radius:10px}.ico.sm svg{width:18px;height:18px}
 .cert:hover .ico,.edu li:hover .ico{border-color:var(--accent);box-shadow:0 0 22px -4px color-mix(in srgb,var(--accent) 55%,transparent)}
+.ico.logo{background:#f3f1ea;border-color:#f3f1ea;padding:6px;overflow:hidden}
+.ico.sm.logo{padding:4px}
+.ico.logo img{display:block;height:30px;width:auto;max-width:none;object-fit:contain}
+.ico.sm.logo img{height:26px}
+.ico.wordmark{width:auto;padding:6px 12px}
+.ico.logo.fill{padding:0}.ico.logo.fill img{width:34px;height:34px;object-fit:cover}
+.cert:hover .ico.logo,.edu li:hover .ico.logo{border-color:var(--accent)}
 .chead{display:flex;align-items:center;gap:14px;margin-bottom:14px}
 .chead .issuer{margin:0}
 .grant{display:inline-flex;align-items:center;gap:12px;margin:2px 0 14px;padding:6px 16px 6px 6px;border:1px solid color-mix(in srgb,var(--p) 45%,var(--line));border-radius:99px;background:color-mix(in srgb,var(--p) 8%,transparent);color:var(--ink)!important;max-width:none!important}
