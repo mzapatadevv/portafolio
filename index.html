@@ -1,156 +1,282 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miguel Zapata · Software Developer</title>
-  <meta name="description" content="Software Developer en Medellín, Colombia. APIs, interfaces web y soluciones centradas en el usuario con .NET, React, Angular y Spring Boot.">
+  <meta name="description" content="Miguel Zapata Jiménez, Software Developer en Medellín, Colombia. Interfaces con React y Remix, APIs con ASP.NET Core y Node.js, bases de datos PostgreSQL, MongoDB y MySQL.">
+  <meta name="author" content="Miguel Zapata Jiménez">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="canonical" href="https://portafoliomzj.vercel.app/">
+  <link rel="alternate" hreflang="es" href="https://portafoliomzj.vercel.app/">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="Miguel Zapata · Software Developer">
-  <meta property="og:description" content="Transformo requisitos en soluciones funcionales y eficientes.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='800' text-anchor='middle' fill='%23ff4d2e'%3EMZ%3C/text%3E%3C/svg%3E">
+  <meta property="og:description" content="Frontend, backend y bases de datos. Más de 2 años de experiencia profesional. Medellín, Colombia.">
+  <meta property="og:url" content="https://portafoliomzj.vercel.app/">
+  <meta property="og:locale" content="es_CO">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0b'/%3E%3Ctext x='16' y='22' font-size='15' font-family='Georgia,serif' font-style='italic' text-anchor='middle' fill='%23e2b866'%3Emz%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Miguel Zapata Jiménez","jobTitle":"Software Developer","url":"https://portafoliomzj.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Medellín","addressCountry":"CO"},"worksFor":{"@type":"Organization","name":"IAS Software"},"sameAs":["https://github.com/mzapatadevv","https://www.linkedin.com/in/miguel-zapata/"],"knowsAbout":["React","Remix","ASP.NET Core","Node.js","PostgreSQL","MongoDB","REST APIs"]}
+  </script>
 </head>
 <body>
-  <canvas id="bg" aria-hidden="true"></canvas>
-  <div class="grain" aria-hidden="true"></div>
+  <a class="skip" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
+  <div class="progress" aria-hidden="true"></div>
 
-  <header class="nav">
-    <a href="#top" class="logo" aria-label="Inicio">MZ</a>
-    <nav aria-label="Secciones">
-      <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
-      <a href="#experiencia" data-es="Experiencia" data-en="Experience">Experiencia</a>
-      <a href="#stack" data-es="Stack" data-en="Stack">Stack</a>
-      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+  <header class="top">
+    <a href="#inicio" class="mark" aria-label="Miguel Zapata, inicio">mz<span>.</span></a>
+    <nav aria-label="Principal">
+      <a href="#sobre-mi" data-en="About">Sobre mí</a>
+      <a href="#experiencia" data-en="Experience">Experiencia</a>
+      <a href="#proyectos" data-en="Projects">Proyectos</a>
+      <a href="#stack" data-en="Stack">Stack</a>
+      <a href="#formacion" data-en="Education">Formación</a>
+      <a href="#contacto" data-en="Contact">Contacto</a>
     </nav>
-    <div class="nav-tools">
-      <button id="lang" class="pill" aria-label="Cambiar idioma">EN</button>
-      <button id="motion" class="pill" aria-pressed="false" data-es="Reducir movimiento" data-en="Reduce motion">Reducir movimiento</button>
-    </div>
+    <button id="lang" class="lang" aria-label="Switch language / Cambiar idioma"><b>ES</b> / EN</button>
   </header>
 
-  <main id="top">
+  <main id="contenido">
     <!-- HERO -->
-    <section class="hero">
-      <p class="eyebrow mono"><span class="dot"></span><span data-es="Disponible · Medellín, Colombia" data-en="Available · Medellín, Colombia">Disponible · Medellín, Colombia</span></p>
-      <h1 class="giant" aria-label="Miguel Zapata">
-        <span class="line"><span>MIGUEL</span></span>
-        <span class="line"><span>ZAPATA<i class="serif">.dev</i></span></span>
-      </h1>
-      <p class="lead" data-es="Desarrollador de software. Convierto requisitos en soluciones funcionales, eficientes y pensadas para quien las usa." data-en="Software developer. I turn requirements into functional, efficient solutions designed around the people who use them.">Desarrollador de software. Convierto requisitos en soluciones funcionales, eficientes y pensadas para quien las usa.</p>
-      <div class="cta">
-        <a class="btn" href="#proyectos" data-es="Ver proyectos" data-en="See projects">Ver proyectos</a>
-        <a class="btn ghost" href="#contacto" data-es="Hablemos" data-en="Let's talk">Hablemos</a>
+    <section id="inicio" class="hero">
+      <p class="kicker mono"><span class="live" aria-hidden="true"></span><span data-en="Medellín, Colombia · Open to opportunities">Medellín, Colombia · Abierto a nuevas oportunidades</span></p>
+      <h1>Miguel <em>Zapata</em><br>Jiménez</h1>
+      <p class="role" data-en="Software Developer. I build interfaces, APIs and business logic.">Software Developer. Construyo interfaces, APIs y lógica de negocio.</p>
+      <dl class="facts">
+        <div><dt data-en="Experience">Experiencia</dt><dd data-en="2+ years">+2 años</dd></div>
+        <div><dt data-en="Now">Actualmente</dt><dd>IAS Software</dd></div>
+        <div><dt data-en="English">Inglés</dt><dd data-en="B2 certified">B2 certificado</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn primary" href="#proyectos" data-en="View projects">Ver proyectos</a>
+        <a class="btn" href="#contacto" data-en="Get in touch">Contactar</a>
       </div>
-      <div class="scroll mono" aria-hidden="true">scroll ↓</div>
     </section>
 
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="track">
-        <span>.NET</span><span>React</span><span>Angular</span><span>Spring Boot</span><span>Node.js</span><span>TypeScript</span><span>SQL</span><span>NoSQL</span><span>Docker</span><span>AWS</span><span>Azure</span><span>Git</span>
-        <span>.NET</span><span>React</span><span>Angular</span><span>Spring Boot</span><span>Node.js</span><span>TypeScript</span><span>SQL</span><span>NoSQL</span><span>Docker</span><span>AWS</span><span>Azure</span><span>Git</span>
+    <!-- ABOUT -->
+    <section id="sobre-mi" class="block">
+      <h2 class="label mono" data-en="01 — About">01 — Sobre mí</h2>
+      <div class="body">
+        <p class="statement" data-en="Developer with hands-on experience across frontend and backend: interfaces in React and Remix, APIs in ASP.NET Core and Node.js, data in PostgreSQL, MongoDB and MySQL.">Desarrollador con experiencia práctica en frontend y backend: interfaces con React y Remix, APIs con ASP.NET Core y Node.js, y datos en PostgreSQL, MongoDB y MySQL.</p>
+        <p data-en="I work across the whole cycle, from the screen the user touches to the business rules and services behind it. Today I build a talent and training tracking platform at IAS Software, with code review, automated tests and quality analysis as part of the daily routine.">Trabajo en todo el ciclo, desde la pantalla que toca el usuario hasta las reglas de negocio y los servicios que la sostienen. Hoy construyo una plataforma de seguimiento de talento y procesos de formación en IAS Software, con revisión de código, pruebas automatizadas y análisis de calidad en la rutina diaria.</p>
       </div>
-    </div>
-
-    <!-- STATS -->
-    <section class="stats reveal">
-      <div><b class="count" data-to="1" data-suffix="+">0</b><span data-es="año de experiencia profesional" data-en="year of professional experience">año de experiencia profesional</span></div>
-      <div><b class="count" data-to="290" data-suffix="+">0</b><span data-es="commits en la plataforma de IAS Software" data-en="commits on the IAS Software platform">commits en la plataforma de IAS Software</span></div>
-      <div><b class="count" data-to="10">0</b><span data-es="proyectos publicados en GitHub" data-en="projects published on GitHub">proyectos publicados en GitHub</span></div>
-      <div><b class="count" data-to="90" data-suffix="%+">0</b><span data-es="de la audiencia bajo control del administrador en mi app web" data-en="of the audience under admin control in my web app">de la audiencia bajo control del administrador en mi app web</span></div>
-      <div><b class="count" data-to="2">0</b><span data-es="formaciones técnicas y tecnológicas" data-en="technical and technologist degrees">formaciones técnicas y tecnológicas</span></div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="proyectos" class="projects">
-      <div class="head reveal">
-        <h2 class="mega" data-es="PROYECTOS" data-en="PROJECTS">PROYECTOS</h2>
-        <p data-es="Toca una tarjeta para ver cómo está construida. Desliza para ver más." data-en="Tap a card to see how it's built. Swipe for more.">Toca una tarjeta para ver cómo está construida. Desliza para ver más.</p>
-        <div class="filters" role="tablist">
-          <button class="chip on" data-f="all" data-es="Todos" data-en="All">Todos</button>
-          <button class="chip" data-f="back">Backend</button>
-          <button class="chip" data-f="front">Frontend</button>
-          <button class="chip" data-f="learn" data-es="Aprendizaje" data-en="Learning">Aprendizaje</button>
-        </div>
-      </div>
-      <div class="deck" id="deck"></div>
     </section>
 
     <!-- EXPERIENCE -->
-    <section id="experiencia" class="exp">
-      <h2 class="mega reveal" data-es="EXPERIENCIA" data-en="EXPERIENCE">EXPERIENCIA</h2>
-      <article class="job reveal">
-        <div class="when mono" data-es="04/2026 — Actualidad" data-en="04/2026 — Present">04/2026 — Actualidad</div>
-        <div>
-          <h3>IAS Software <i class="serif" data-es="Desarrollador de software" data-en="Software Developer">Desarrollador de software</i></h3>
+    <section id="experiencia" class="block">
+      <h2 class="label mono" data-en="02 — Experience">02 — Experiencia</h2>
+      <div class="body">
+        <article class="job">
+          <header>
+            <h3>IAS Software</h3>
+            <p class="meta"><span data-en="Software Developer">Desarrollador de software</span> <span class="mono">04/2026 — <span data-en="Present">Actualidad</span></span></p>
+          </header>
           <ul>
-            <li data-es="Desarrollo full stack de una plataforma interna de seguimiento de talento y procesos de formación: React y TypeScript en el frontend, Node.js y Express en el backend." data-en="Full stack development of an internal platform for talent tracking and training processes: React and TypeScript on the frontend, Node.js and Express on the backend.">Desarrollo full stack de una plataforma interna de seguimiento de talento y procesos de formación: React y TypeScript en el frontend, Node.js y Express en el backend.</li>
-            <li data-es="Diseño de APIs REST versionadas y documentadas con Swagger, bajo arquitectura limpia y con inyección de dependencias." data-en="Design of versioned REST APIs documented with Swagger, following clean architecture and dependency injection.">Diseño de APIs REST versionadas y documentadas con Swagger, bajo arquitectura limpia y con inyección de dependencias.</li>
-            <li data-es="Persistencia en DynamoDB y servicios de AWS: Cognito para autenticación, SES para correos, Scheduler y Secrets Manager." data-en="DynamoDB persistence and AWS services: Cognito for authentication, SES for email, Scheduler and Secrets Manager.">Persistencia en DynamoDB y servicios de AWS: Cognito para autenticación, SES para correos, Scheduler y Secrets Manager.</li>
-            <li data-es="Módulos de roles y permisos, perfiles de talento, procesos de formación con sus seguimientos y evaluaciones." data-en="Role and permission modules, talent profiles, training processes with follow-ups, and evaluations.">Módulos de roles y permisos, perfiles de talento, procesos de formación con sus seguimientos y evaluaciones.</li>
-            <li data-es="Calidad de código: pruebas con Vitest y Jest, análisis con SonarQube y ESLint, y revisión de código en Azure DevOps." data-en="Code quality: tests with Vitest and Jest, analysis with SonarQube and ESLint, and code review in Azure DevOps.">Calidad de código: pruebas con Vitest y Jest, análisis con SonarQube y ESLint, y revisión de código en Azure DevOps.</li>
-            <li data-es="Herramientas para el equipo: onboarding y entorno local con un solo comando." data-en="Team tooling: one-command developer onboarding and local environment.">Herramientas para el equipo: onboarding y entorno local con un solo comando.</li>
+            <li data-en="Full stack development of an internal talent and training tracking platform: React and TypeScript on the frontend, Node.js and Express on the backend.">Desarrollo full stack de una plataforma interna de seguimiento de talento y procesos de formación: React y TypeScript en el frontend, Node.js y Express en el backend.</li>
+            <li data-en="Versioned REST APIs documented with Swagger, built with clean architecture and dependency injection.">APIs REST versionadas y documentadas con Swagger, con arquitectura limpia e inyección de dependencias.</li>
+            <li data-en="Persistence on DynamoDB and AWS services: Cognito for authentication, SES for email, Scheduler and Secrets Manager.">Persistencia en DynamoDB y servicios de AWS: Cognito para autenticación, SES para correo, Scheduler y Secrets Manager.</li>
+            <li data-en="Modules for roles and permissions, talent profiles, training processes with follow-ups, and evaluations.">Módulos de roles y permisos, perfiles de talento, procesos de formación con seguimientos y evaluaciones.</li>
+            <li data-en="Quality: tests with Vitest and Jest, SonarQube and ESLint analysis, code review in Azure DevOps.">Calidad: pruebas con Vitest y Jest, análisis con SonarQube y ESLint, y revisión de código en Azure DevOps.</li>
           </ul>
-          <p class="win" data-es="Más de 290 commits entre frontend y backend en la plataforma desde que ingresé." data-en="Over 290 commits across frontend and backend on the platform since I joined.">Más de 290 commits entre frontend y backend en la plataforma desde que ingresé.</p>
-        </div>
-      </article>
-      <article class="job reveal">
-        <div class="when mono">10/2023 — 04/2024</div>
-        <div>
-          <h3>Cobelén <i class="serif" data-es="Desarrollador de software" data-en="Software Developer">Desarrollador de software</i></h3>
+        </article>
+        <article class="job">
+          <header>
+            <h3>Cobelén</h3>
+            <p class="meta"><span data-en="Software Developer">Desarrollador de software</span> <span class="mono">10/2023 — 04/2024</span></p>
+          </header>
           <ul>
-            <li data-es="Desarrollo y mantenimiento de aplicaciones web internas y externas, frontend y backend." data-en="Built and maintained internal and external web applications, frontend and backend.">Desarrollo y mantenimiento de aplicaciones web internas y externas, frontend y backend.</li>
-            <li data-es="Integración de bases de datos relacionales y no relacionales para información institucional y confidencial." data-en="Integrated relational and non-relational databases for institutional and confidential data.">Integración de bases de datos relacionales y no relacionales para información institucional y confidencial.</li>
-            <li data-es="Pruebas funcionales y validaciones de lo implementado, con metodologías ágiles." data-en="Functional testing and validation of delivered work, using agile methodologies.">Pruebas funcionales y validaciones de lo implementado, con metodologías ágiles.</li>
+            <li data-en="Development and maintenance of internal and external web applications, frontend and backend.">Desarrollo y mantenimiento de aplicaciones web internas y externas, frontend y backend.</li>
+            <li data-en="Integration of relational and non-relational databases handling confidential institutional information.">Integración de bases de datos relacionales y no relacionales para información institucional y confidencial.</li>
+            <li data-en="Functional testing and validation of delivered work; secure development practices and agile methodologies.">Pruebas funcionales y validación de lo entregado; prácticas de desarrollo seguro y metodologías ágiles.</li>
+            <li data-en="Basic technical support to internal users on incidents and improvements to digital tools.">Soporte técnico básico a usuarios internos en incidencias y mejoras de herramientas digitales.</li>
           </ul>
-          <p class="win" data-es="Logro: app web para descubrir oportunidades de estudio y personalizar la experiencia, con control para administradores de más del 90% de su audiencia." data-en="Achievement: a web app to discover study opportunities and personalize the experience, giving admins control over more than 90% of their audience.">Logro: app web para descubrir oportunidades de estudio y personalizar la experiencia, con control para administradores de más del 90% de su audiencia.</p>
+          <p class="win"><span class="mono" data-en="Achievement">Logro</span> <span data-en="Built a web application that helps users discover study opportunities and personalize their experience, giving administrators control over more than 90% of their audience.">Desarrollé una aplicación web que ayuda a los usuarios a descubrir oportunidades de estudio y personalizar su experiencia, y que da a los administradores control sobre más del 90% de su audiencia.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="proyectos" class="block">
+      <h2 class="label mono" data-en="03 — Featured projects">03 — Proyectos destacados</h2>
+      <div class="body">
+
+        <details class="case" open>
+          <summary>
+            <span class="num mono">01</span>
+            <span class="ttl">Banco de Oportunidades</span>
+            <span class="tag mono" data-en="Team project · Full stack">Proyecto en equipo · Full stack</span>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p class="lede" data-en="A platform that centralizes study and training opportunities published by institutions, organized by categories and topics, with separate experiences for users and administrators.">Plataforma que centraliza oportunidades de estudio y formación publicadas por instituciones, organizadas por categorías y temas, con experiencias distintas para usuarios y administradores.</p>
+            <div class="cols">
+              <div>
+                <h4 class="mono" data-en="My contribution">Mi participación</h4>
+                <ul>
+                  <li data-en="Frontend: admin panel with views for users, categories and institutions, and creation, editing and deletion of opportunities.">Frontend: panel de administración con vistas de usuarios, categorías e instituciones, y creación, edición y eliminación de oportunidades.</li>
+                  <li data-en="User and admin profile views, session handling, logout and role-based redirects.">Vistas de perfil de usuario y administrador, manejo de sesiones, cierre de sesión y redirecciones por rol.</li>
+                  <li data-en="Backend: CRUD for opportunities and institution–bootcamp relations, entity models and relationships.">Backend: CRUD de oportunidades y de la relación institución–bootcamp, modelos de entidades y relaciones.</li>
+                  <li data-en="Deployment setup on Azure Static Web Apps.">Configuración del despliegue en Azure Static Web Apps.</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mono" data-en="Capabilities">Funcionalidades</h4>
+                <ul>
+                  <li data-en="JWT authentication and roles.">Autenticación con JWT y roles.</li>
+                  <li data-en="REST APIs for users, institutions, opportunities, categories, topics and bootcamps.">APIs REST de usuarios, instituciones, oportunidades, categorías, temas y bootcamps.</li>
+                  <li data-en="Relational model in PostgreSQL with migrations in Entity Framework Core.">Modelo relacional en PostgreSQL con migraciones de Entity Framework Core.</li>
+                  <li data-en="API documentation with Swagger / OpenAPI.">Documentación de la API con Swagger / OpenAPI.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="stackline mono">React · Remix · Tailwind CSS · ASP.NET Core · .NET 9 · Entity Framework Core · PostgreSQL · JWT · Swagger</p>
+            <p class="links">
+              <a href="https://github.com/mzapatadevv/FrontEndAntivirus" target="_blank" rel="noopener">Frontend ↗</a>
+              <a href="https://github.com/Backend-API-REST-Antivirus/API-Antivirus" target="_blank" rel="noopener">Backend ↗</a>
+            </p>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary>
+            <span class="num mono">02</span>
+            <span class="ttl">Inteia · EcosistemaAPI</span>
+            <span class="tag mono" data-en="Team project · Backend">Proyecto en equipo · Backend</span>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p class="lede" data-en="REST API to manage the information sources of an innovation ecosystem: organizations, resources, research groups, calls and events, with filtering by category.">API REST para gestionar las fuentes de información de un ecosistema de innovación: organizaciones, recursos, grupos de investigación, convocatorias y eventos, con filtrado por categoría.</p>
+            <div class="cols">
+              <div>
+                <h4 class="mono" data-en="My contribution">Mi participación</h4>
+                <ul>
+                  <li data-en="Project bootstrap and folder structure.">Estructura base del proyecto y organización de carpetas.</li>
+                  <li data-en="JWT authentication with MongoDB, including user registration and login.">Autenticación con JWT sobre MongoDB, con registro e inicio de sesión de usuarios.</li>
+                  <li data-en="User CRUD using deactivation instead of deletion, and the user–portfolio relation.">CRUD de usuarios con desactivación en lugar de borrado, y relación usuario–portafolio.</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mono" data-en="Capabilities">Funcionalidades</h4>
+                <ul>
+                  <li data-en="Layered structure: controllers, services, interfaces, DTOs and models.">Estructura por capas: controladores, servicios, interfaces, DTOs y modelos.</li>
+                  <li data-en="Dozens of endpoints for ecosystem entities.">Decenas de endpoints para las entidades del ecosistema.</li>
+                  <li data-en="Deployed on Render.">Desplegada en Render.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="stackline mono">ASP.NET Core · C# · MongoDB Atlas · JWT · Render</p>
+            <p class="links"><a href="https://github.com/mzapatadevv/Inteia.Api" target="_blank" rel="noopener">GitHub ↗</a></p>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary>
+            <span class="num mono">03</span>
+            <span class="ttl" data-en="Talent tracking platform (IAS Software)">Plataforma de seguimiento de talento (IAS Software)</span>
+            <span class="tag mono" data-en="Professional · Full stack">Profesional · Full stack</span>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="detail">
+            <p class="lede" data-en="Internal platform to follow talent and their training processes. The repository is private, so I describe it here without internal details.">Plataforma interna para dar seguimiento al talento y a sus procesos de formación. El repositorio es privado, por eso la describo sin detalles internos.</p>
+            <div class="cols">
+              <div>
+                <h4 class="mono" data-en="My contribution">Mi participación</h4>
+                <ul>
+                  <li data-en="Features across frontend and backend: talent profiles, training processes and their follow-ups, evaluations.">Funcionalidades en frontend y backend: perfiles de talento, procesos de formación y sus seguimientos, evaluaciones.</li>
+                  <li data-en="Permission model that grants views and actions from effective permissions.">Modelo de permisos que habilita vistas y acciones según los permisos efectivos.</li>
+                  <li data-en="Developer tooling: one-command onboarding and local environment.">Herramientas para el equipo: onboarding y entorno local con un solo comando.</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mono" data-en="Engineering practices">Prácticas de ingeniería</h4>
+                <ul>
+                  <li data-en="Clean architecture and dependency injection.">Arquitectura limpia e inyección de dependencias.</li>
+                  <li data-en="Unit tests, SonarQube and ESLint gates, pull request review.">Pruebas unitarias, controles de SonarQube y ESLint, y revisión de pull requests.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="stackline mono">React · TypeScript · Node.js · Express · DynamoDB · AWS Cognito · SES · Vitest · Jest</p>
+            <p class="links"><span class="private mono" data-en="Private repository">Repositorio privado</span></p>
+          </div>
+        </details>
+
+        <div class="more">
+          <h3 class="mono" data-en="More work">Más trabajo</h3>
+          <ul>
+            <li><a href="https://github.com/mzapatadevv/productapp_backend" target="_blank" rel="noopener"><b>ProductApp Backend</b><span data-en="REST API for a product inventory with Express 5, MySQL and Docker.">API REST de inventario de productos con Express 5, MySQL y Docker.</span><i class="mono">Node.js · MySQL · Docker</i></a></li>
+            <li><a href="https://github.com/mzapatadevv/HojaDeVida" target="_blank" rel="noopener"><b data-en="Web résumé">Hoja de vida web</b><span data-en="Interactive résumé with a serverless contact form.">Currículo interactivo con formulario de contacto serverless.</span><i class="mono">JavaScript · Nodemailer</i></a></li>
+            <li><a href="https://github.com/mzapatadevv/ahorcadito-minigame" target="_blank" rel="noopener"><b>Ahorcadito</b><span data-en="Hangman game with programming words and hints.">Juego del ahorcado con palabras y pistas de programación.</span><i class="mono">HTML · CSS · JavaScript</i></a></li>
+            <li><a href="https://github.com/mzapatadevv/library_oop" target="_blank" rel="noopener"><b data-en="Library OOP">Biblioteca OOP</b><span data-en="Books, users and loans modeled with object-oriented design.">Libros, usuarios y préstamos con diseño orientado a objetos.</span><i class="mono">Java</i></a></li>
+          </ul>
+          <p class="all"><a href="https://github.com/mzapatadevv?tab=repositories" target="_blank" rel="noopener" data-en="All repositories on GitHub ↗">Todos los repositorios en GitHub ↗</a></p>
         </div>
-      </article>
-      <article class="job reveal">
-        <div class="when mono">2026</div>
-        <div>
-          <h3>SENA <i class="serif" data-es="Tecnólogo en Análisis y Desarrollo de Software" data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</i></h3>
-        </div>
-      </article>
-      <article class="job reveal">
-        <div class="when mono">2023</div>
-        <div>
-          <h3>Salazar y Herrera <i class="serif" data-es="Técnico en Programación de Software" data-en="Technical Degree in Software Programming">Técnico en Programación de Software</i></h3>
-        </div>
-      </article>
+      </div>
     </section>
 
     <!-- STACK -->
-    <section id="stack" class="stack">
-      <h2 class="mega reveal" data-es="STACK" data-en="STACK">STACK</h2>
-      <div class="cols reveal">
-        <div><h4 class="mono">Backend</h4><p>Node.js · Express · TypeScript · .NET · C# · Spring Boot · Java</p></div>
-        <div><h4 class="mono">Frontend</h4><p>React · PrimeReact · Angular · TypeScript · JavaScript · HTML · CSS</p></div>
-        <div><h4 class="mono" data-es="Datos" data-en="Data">Datos</h4><p>DynamoDB · SQL · MySQL · NoSQL</p></div>
-        <div><h4 class="mono">Cloud</h4><p>AWS Cognito · SES · Scheduler · Secrets Manager · Azure</p></div>
-        <div><h4 class="mono" data-es="Calidad" data-en="Quality">Calidad</h4><p>Vitest · Jest · SonarQube · ESLint · Swagger</p></div>
-        <div><h4 class="mono">DevOps</h4><p>Git · GitHub · Azure DevOps · Docker · CI/CD</p></div>
+    <section id="stack" class="block">
+      <h2 class="label mono">04 — Stack</h2>
+      <div class="body">
+        <dl class="stack">
+          <div><dt>Frontend</dt><dd>JavaScript · React · Remix · HTML5 · CSS3 · Tailwind CSS</dd></div>
+          <div><dt>Backend</dt><dd>C# · ASP.NET Core · .NET 9 · Node.js · Express.js · REST APIs · JWT · <span data-en="cookie-based authentication">autenticación con cookies</span></dd></div>
+          <div><dt data-en="Databases">Bases de datos</dt><dd>PostgreSQL · MongoDB · MySQL · Entity Framework Core</dd></div>
+          <div><dt data-en="Tools">Herramientas</dt><dd>Git · Docker · Swagger · Visual Studio Code · Visual Studio · Android Studio · WSL Ubuntu</dd></div>
+          <div class="soft"><dt data-en="In my current role">En mi rol actual</dt><dd>TypeScript · DynamoDB · AWS (Cognito, SES) · Vitest · Jest · SonarQube</dd></div>
+        </dl>
       </div>
-      <p class="soft reveal" data-es="Y además: pensamiento analítico, resolución de problemas, trabajo en equipo y sentido de urgencia." data-en="Also: analytical thinking, problem solving, teamwork and a sense of urgency.">Y además: pensamiento analítico, resolución de problemas, trabajo en equipo y sentido de urgencia.</p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="formacion" class="block">
+      <h2 class="label mono" data-en="05 — Education">05 — Formación</h2>
+      <div class="body">
+        <div class="edu">
+          <h3 class="mono" data-en="Degrees">Títulos</h3>
+          <ul>
+            <li><b data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</b><span>SENA · 2026</span></li>
+            <li><b data-en="Technical Degree in Software Programming">Técnico en Programación de Software</b><span>Institución Universitaria Salazar y Herrera · 2023</span></li>
+          </ul>
+        </div>
+        <div class="edu">
+          <h3 class="mono" data-en="Courses">Cursos</h3>
+          <ul>
+            <li><b data-en="Web Development course">Curso de Desarrollo Web</b><span>Universidad EAFIT</span></li>
+          </ul>
+        </div>
+        <div class="edu">
+          <h3 class="mono" data-en="Certifications">Certificaciones</h3>
+          <ul>
+            <li><b data-en="English, level B2">Inglés, nivel B2</b><span data-en="Certified">Certificado</span></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contacto" class="contact">
-      <h2 class="mega reveal" data-es="HABLEMOS" data-en="LET'S TALK">HABLEMOS</h2>
-      <p class="lead reveal" data-es="¿Tienes un proyecto, una vacante o una idea? Escríbeme." data-en="Got a project, an opening or an idea? Write to me.">¿Tienes un proyecto, una vacante o una idea? Escríbeme.</p>
-      <div class="links reveal">
-        <button id="copy" class="btn" data-es="Copiar correo" data-en="Copy email">Copiar correo</button>
-        <a class="btn ghost" href="https://www.linkedin.com/in/miguel-zapata/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/mzapatadevv" target="_blank" rel="noopener">GitHub</a>
+    <section id="contacto" class="block contact">
+      <h2 class="label mono" data-en="06 — Contact">06 — Contacto</h2>
+      <div class="body">
+        <p class="statement" data-en="If you are building a team and need a developer who can work on both sides of the stack, let's talk.">Si estás armando un equipo y necesitas a alguien que trabaje en ambos lados del stack, hablemos.</p>
+        <ul class="reach">
+          <li><span class="mono" data-en="Email">Correo</span><a href="mailto:miguelzj0909@gmail.com">miguelzj0909@gmail.com</a><button id="copy" class="copy mono" data-en="Copy">Copiar</button></li>
+          <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/miguel-zapata/" target="_blank" rel="noopener">linkedin.com/in/miguel-zapata ↗</a></li>
+          <li><span class="mono">GitHub</span><a href="https://github.com/mzapatadevv" target="_blank" rel="noopener">github.com/mzapatadevv ↗</a></li>
+          <li><span class="mono" data-en="Location">Ubicación</span><span>Medellín, Colombia · <span data-en="Open to remote work">Disponible para trabajo remoto</span></span></li>
+        </ul>
       </div>
-      <p class="mono mail">miguelzj0909@gmail.com</p>
     </section>
   </main>
 
-  <footer class="foot mono">© 2026 Miguel Zapata Jiménez · Medellín, Colombia</footer>
+  <footer class="foot mono">
+    <span>© 2026 Miguel Zapata Jiménez</span>
+    <a href="#inicio" data-en="Back to top ↑">Volver arriba ↑</a>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
