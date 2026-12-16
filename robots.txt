@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portafoliomzj.vercel.app/sitemap.xml
