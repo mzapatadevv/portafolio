@@ -27,7 +27,7 @@
   </script>
   <link rel="modulepreload" href="vendor/hero3d.js">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Miguel Zapata Jiménez","jobTitle":"Software Developer","url":"https://portafoliomzj.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Medellín","addressCountry":"CO"},"worksFor":{"@type":"Organization","name":"IAS Software"},"sameAs":["https://github.com/mzapatadevv","https://www.linkedin.com/in/miguel-zapata/"],"knowsAbout":["React","Remix","ASP.NET Core","Node.js","PostgreSQL","MongoDB","REST APIs"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Miguel Zapata Jiménez","jobTitle":"Software Developer","url":"https://portafoliomzj.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Medellín","addressCountry":"CO"},"worksFor":{"@type":"Organization","name":"IAS Software"},"alumniOf":[{"@type":"EducationalOrganization","name":"SENA"},{"@type":"EducationalOrganization","name":"Institución Universitaria Salazar y Herrera"},{"@type":"EducationalOrganization","name":"Universidad EAFIT"}],"sameAs":["https://github.com/mzapatadevv","https://www.linkedin.com/in/miguel-zapata/"],"knowsAbout":["React","Remix","ASP.NET Core","Node.js","PostgreSQL","MongoDB","REST APIs"]}
   </script>
 </head>
 <body>
@@ -42,22 +42,28 @@
       <a href="#proyectos" data-en="Projects">Proyectos</a>
       <a href="#stack" data-en="Stack">Stack</a>
       <a href="#formacion" data-en="Education">Formación</a>
+      <a href="#certificaciones" data-en="Certifications">Certificaciones</a>
       <a href="#contacto" data-en="Contact">Contacto</a>
     </nav>
-    <button id="lang" class="lang" aria-label="Switch language / Cambiar idioma"><b>ES</b> / EN</button>
+    <div class="tools">
+      <button id="cmdk" class="lang" aria-haspopup="dialog" aria-label="Command menu / Menú de comandos"><span class="k-desk mono">Ctrl K</span><span class="k-mob mono" data-en="Menu">Menú</span></button>
+      <button id="lang" class="lang" aria-label="Switch language / Cambiar idioma"><b>ES</b> / EN</button>
+    </div>
   </header>
 
   <main id="contenido">
     <!-- HERO -->
     <section id="inicio" class="hero">
-      <div class="hero-3d" aria-hidden="true"><canvas id="scene"></canvas></div>
+      <div class="moon deco" aria-hidden="true"></div>
+      <div class="hero-3d deco" aria-hidden="true"><canvas id="scene"></canvas></div>
+      <div class="forest deco" aria-hidden="true"></div>
       <p class="kicker mono"><span class="live" aria-hidden="true"></span><span data-en="Medellín, Colombia · Open to opportunities">Medellín, Colombia · Abierto a nuevas oportunidades</span></p>
       <h1>Miguel <em>Zapata</em><br>Jiménez</h1>
-      <p class="role" data-en="Software Developer. I build interfaces, APIs and business logic.">Software Developer. Construyo interfaces, APIs y lógica de negocio.</p>
+      <p class="role" data-en="Software developer in love with creative ideas. I build interfaces, APIs and business logic.">Desarrollador de software enamorado de las ideas creativas. Construyo interfaces, APIs y lógica de negocio.</p>
       <dl class="facts">
         <div><dt data-en="Experience">Experiencia</dt><dd data-en="2+ years">+2 años</dd></div>
         <div><dt data-en="Now">Actualmente</dt><dd>IAS Software</dd></div>
-        <div><dt data-en="English">Inglés</dt><dd data-en="B2 certified">B2 certificado</dd></div>
+        <div><dt data-en="English">Inglés</dt><dd data-en="Bilingual">Bilingüe</dd></div>
       </dl>
       <div class="actions">
         <a class="btn primary" href="#proyectos" data-en="View projects">Ver proyectos</a>
@@ -255,6 +261,7 @@
           <div><dt>Backend</dt><dd>C# · ASP.NET Core · .NET 9 · Node.js · Express.js · REST APIs · JWT · <span data-en="cookie-based authentication">autenticación con cookies</span></dd></div>
           <div><dt data-en="Databases">Bases de datos</dt><dd>PostgreSQL · MongoDB · MySQL · Entity Framework Core</dd></div>
           <div><dt data-en="Tools">Herramientas</dt><dd>Git · Docker · Swagger · Visual Studio Code · Visual Studio · Android Studio · WSL Ubuntu</dd></div>
+          <div><dt data-en="AI">IA</dt><dd>Prompt Engineering · Claude Code · Claude API · Model Context Protocol · Agent Skills</dd></div>
           <div class="soft"><dt data-en="Also worked with">También he trabajado con</dt><dd>Java · Spring Boot · Python · Ruby · Angular</dd></div>
           <div class="soft"><dt data-en="In my current role">En mi rol actual</dt><dd>TypeScript · DynamoDB · AWS (Cognito, SES) · Vitest · Jest · SonarQube</dd></div>
         </dl>
@@ -268,28 +275,85 @@
         <div class="edu">
           <h3 class="mono" data-en="Degrees">Títulos</h3>
           <ul>
-            <li><b data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</b><span>SENA · 2026</span></li>
+            <li><b data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</b><span data-en="SENA · 2024 — 2026 · Degree awarded in December 2026">SENA · 2024 — 2026 · Título otorgado en diciembre de 2026</span></li>
             <li><b data-en="Technical Degree in Software Programming">Técnico en Programación de Software</b><span>Institución Universitaria Salazar y Herrera · 2023</span></li>
           </ul>
         </div>
         <div class="edu">
-          <h3 class="mono" data-en="Courses">Cursos</h3>
+          <h3 class="mono" data-en="Languages">Idiomas</h3>
           <ul>
-            <li><b data-en="Web Development course">Curso de Desarrollo Web</b><span>Universidad EAFIT</span></li>
+            <li><b data-en="Spanish">Español</b><span data-en="Native">Nativo</span></li>
+            <li><b data-en="English">Inglés</b><span data-en="Bilingual">Bilingüe</span></li>
           </ul>
         </div>
-        <div class="edu">
-          <h3 class="mono" data-en="Certifications">Certificaciones</h3>
-          <ul>
-            <li><b data-en="English, level B2">Inglés, nivel B2</b><span data-en="Certified">Certificado</span></li>
-          </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certificaciones" class="block">
+      <h2 class="label mono" data-en="06 — Certifications">06 — Certificaciones</h2>
+      <div class="body">
+        <div class="certs">
+          <article class="cert wide">
+            <p class="issuer mono">Anthropic · Claude Academy</p>
+            <div class="bignum"><b class="count" data-to="16">16</b><span class="mono" data-en="verifiable badges">insignias verificables</span></div>
+            <p data-en="Training in AI-assisted development: Claude Code, the Claude API, Model Context Protocol, Agent Skills, subagents and Claude on Google Cloud's Vertex AI. Every badge has its own verification link.">Formación en desarrollo con IA: Claude Code, la API de Claude, Model Context Protocol, Agent Skills, subagentes y Claude en Vertex AI de Google Cloud. Cada insignia tiene su propio enlace de verificación.</p>
+            <details class="badges">
+              <summary class="mono" data-en="See all 16 badges">Ver las 16 insignias</summary>
+              <ul>
+                <li><a href="https://academy.claude.com/verify/86e8092a719c259d16f2703fd98f95ae" target="_blank" rel="noopener">Claude 101</a></li>
+                <li><a href="https://academy.claude.com/verify/5012050234e602307333eee0b2215419" target="_blank" rel="noopener">Claude Code in Action</a></li>
+                <li><a href="https://academy.claude.com/verify/6502619884ee25f9d15fc4fae6b83f86" target="_blank" rel="noopener">Building with the Claude API</a></li>
+                <li><a href="https://academy.claude.com/verify/97e790a75b0e85be6af772be6faa65f7" target="_blank" rel="noopener">Introduction to Model Context Protocol</a></li>
+                <li><a href="https://academy.claude.com/verify/026ad6abeae25bde3f62ca32a68bbe88" target="_blank" rel="noopener">Model Context Protocol: Advanced Topics</a></li>
+                <li><a href="https://academy.claude.com/verify/755a20bfc10983b012ec40247e936613" target="_blank" rel="noopener">Introduction to Agent Skills</a></li>
+                <li><a href="https://academy.claude.com/verify/99cdd833360fb96ecad6d7fe2c6c1be0" target="_blank" rel="noopener">Introduction to Subagents</a></li>
+                <li><a href="https://academy.claude.com/verify/b728affd5b2233d0bf01ade81880daec" target="_blank" rel="noopener">Introduction to Claude Cowork</a></li>
+                <li><a href="https://academy.claude.com/verify/5d6af4459a591453197ba200a97fcc23" target="_blank" rel="noopener">Claude with Google Cloud's Vertex AI</a></li>
+                <li><a href="https://academy.claude.com/verify/6327245e14861165232052fe56704653" target="_blank" rel="noopener">AI Fluency: Framework &amp; Foundations</a></li>
+                <li><a href="https://academy.claude.com/verify/1b7f48bb2a2ce1f78fcccbb7fa8fcdad" target="_blank" rel="noopener">AI Fluency for Builders</a></li>
+                <li><a href="https://academy.claude.com/verify/bb3feee57a4e835b3ffbded5c4a16ac0" target="_blank" rel="noopener">AI Fluency for Students</a></li>
+                <li><a href="https://academy.claude.com/verify/2ca53480b032fcfdb71ecf7309ed509a" target="_blank" rel="noopener">AI Fluency for Educators</a></li>
+                <li><a href="https://academy.claude.com/verify/994ab12e4151a66e95e5af9c8abd7ded" target="_blank" rel="noopener">AI Fluency for Nonprofits</a></li>
+                <li><a href="https://academy.claude.com/verify/cd8ce2f024507519e2ec4c5b416e882b" target="_blank" rel="noopener">AI Fluency for Small Businesses</a></li>
+                <li><a href="https://academy.claude.com/verify/a906c0b4bb90fbf8d91b41207f1e648f" target="_blank" rel="noopener">Teaching AI Fluency</a></li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="cert">
+            <p class="issuer mono">IBM Skills Network · Coursera</p>
+            <h3>Prompt Engineering for Generative AI: Build Better AI Prompts</h3>
+            <ul class="items">
+              <li><span data-en="Completed in December 2025">Completado en diciembre de 2025</span><a href="https://coursera.org/verify/26T0OH8L7WH9" target="_blank" rel="noopener" data-en="Verify ↗">Verificar ↗</a></li>
+            </ul>
+          </article>
+
+          <article class="cert">
+            <p class="issuer mono" data-en="Universidad EAFIT · NODO">Universidad EAFIT · NODO</p>
+            <h3 data-en="Web Development">Desarrollo Web</h3>
+            <ul class="items">
+              <li><b data-en="Web Development: Backend">Desarrollo Web: Backend</b><span data-en="182 hours · December 2024">182 horas · diciembre 2024</span></li>
+              <li><b data-en="Web Development: Frontend">Desarrollo Web: Frontend</b><span data-en="182 hours · December 2024">182 horas · diciembre 2024</span></li>
+            </ul>
+          </article>
+
+          <article class="cert wide">
+            <p class="issuer mono">SENA</p>
+            <h3 data-en="Complementary courses">Cursos complementarios</h3>
+            <ul class="items">
+              <li><b data-en="Implementing NoSQL databases">Implementación de bases de datos NoSQL</b><span data-en="48 hours · April 2026">48 horas · abril 2026</span></li>
+              <li><b data-en="Intermediate English, levels 1 and 2">Inglés intermedio, niveles 1 y 2</b><span data-en="48 hours each · October and December 2025">48 horas cada uno · octubre y diciembre 2025</span></li>
+              <li><b data-en="Bilingualism Week: English on Top">Semana de bilingüismo: English on Top</b><span data-en="4 hours · November 2024">4 horas · noviembre 2024</span></li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contacto" class="block contact">
-      <h2 class="label mono" data-en="06 — Contact">06 — Contacto</h2>
+      <h2 class="label mono" data-en="07 — Contact">07 — Contacto</h2>
       <div class="body">
         <p class="statement" data-en="If you are building a team and need a developer who can work on both sides of the stack, let's talk.">Si estás armando un equipo y necesitas a alguien que trabaje en ambos lados del stack, hablemos.</p>
         <form id="contact-form" class="form" novalidate>
@@ -317,6 +381,13 @@
     <span>© 2026 Miguel Zapata Jiménez</span>
     <a href="#inicio" data-en="Back to top ↑">Volver arriba ↑</a>
   </footer>
+  <dialog id="palette" class="palette" aria-label="Menú de comandos">
+    <div class="pal-box">
+      <input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Ir a una sección o ejecutar una acción…">
+      <ul id="pal-list" role="listbox"></ul>
+      <p class="pal-hint mono">↑ ↓ · Enter · Esc</p>
+    </div>
+  </dialog>
   <div class="cursor" aria-hidden="true"></div>
   <script src="vendor/gsap.min.js"></script>
   <script src="vendor/ScrollTrigger.min.js"></script>
