@@ -111,6 +111,11 @@ main{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 .stack .soft dd{color:var(--soft)}
 .stack .soft dt{color:var(--mute)}
 
+/* services (about) */
+.services{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.services li{border:1px solid var(--line);border-radius:99px;padding:7px 16px;color:var(--soft);font-size:.9rem;transition:.25s}
+.services li:hover{border-color:var(--accent);color:var(--ink)}
+
 /* principles (about) */
 .principles{display:grid;gap:0;margin-top:44px;border-top:1px solid var(--line)}
 .principles>div{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
