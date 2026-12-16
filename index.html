@@ -78,6 +78,20 @@
       <div class="body">
         <p class="statement" data-en="Developer with hands-on experience across frontend and backend: interfaces in React and Remix, APIs in ASP.NET Core and Node.js, data in PostgreSQL, MongoDB and MySQL.">Desarrollador con experiencia práctica en frontend y backend: interfaces con React y Remix, APIs con ASP.NET Core y Node.js, y datos en PostgreSQL, MongoDB y MySQL.</p>
         <p data-en="I work across the whole cycle, from the screen the user touches to the business rules and services behind it. Today I build a talent and training tracking platform at IAS Software, with code review, automated tests and quality analysis as part of the daily routine.">Trabajo en todo el ciclo, desde la pantalla que toca el usuario hasta las reglas de negocio y los servicios que la sostienen. Hoy construyo una plataforma de seguimiento de talento y procesos de formación en IAS Software, con revisión de código, pruebas automatizadas y análisis de calidad en la rutina diaria.</p>
+        <dl class="principles">
+          <div>
+            <dt data-en="Abstraction">Abstracción</dt>
+            <dd data-en="I focus on what is essential in each problem and simplify complex systems so every component has one clear job. The result is software that is easier to maintain and to extend.">Me concentro en lo esencial de cada problema y simplifico sistemas complejos para que cada componente tenga una función clara. El resultado es software más fácil de mantener y de ampliar.</dd>
+          </div>
+          <div>
+            <dt data-en="Method and collaboration">Metodología y colaboración</dt>
+            <dd data-en="Agile methods such as Scrum and Kanban, clear code documentation, unit tests and code review are part of how I work, not extras.">Metodologías ágiles como Scrum y Kanban, documentación clara del código, pruebas unitarias y code review forman parte de mi forma de trabajar, no son un extra.</dd>
+          </div>
+          <div>
+            <dt data-en="Backend focus">Enfoque backend</dt>
+            <dd data-en="I am drawn to robust architectures and design patterns that keep systems scalable, and I like working with teams that value them.">Me atraen las arquitecturas robustas y los patrones de diseño que mantienen los sistemas escalables, y me gusta trabajar con equipos que los valoran.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -224,7 +238,7 @@
           <ul>
             <li><a href="https://github.com/mzapatadevv/productapp_backend" target="_blank" rel="noopener"><b>ProductApp Backend</b><span data-en="REST API for a product inventory with Express 5, MySQL and Docker.">API REST de inventario de productos con Express 5, MySQL y Docker.</span><i class="mono">Node.js · MySQL · Docker</i></a></li>
             <li><a href="https://github.com/mzapatadevv/HojaDeVida" target="_blank" rel="noopener"><b data-en="Web résumé">Hoja de vida web</b><span data-en="Interactive résumé with a serverless contact form.">Currículo interactivo con formulario de contacto serverless.</span><i class="mono">JavaScript · Nodemailer</i></a></li>
-            <li><a href="https://github.com/mzapatadevv/ahorcadito-minigame" target="_blank" rel="noopener"><b>Ahorcadito</b><span data-en="Hangman game with programming words and hints.">Juego del ahorcado con palabras y pistas de programación.</span><i class="mono">HTML · CSS · JavaScript</i></a></li>
+            <li><a href="https://github.com/mzapatadevv/ahorcadito-minigame" target="_blank" rel="noopener"><b>Ahorcadito</b><span data-en="Hangman game with programming words, hints and win, loss and level counters.">Juego del ahorcado con palabras de programación, pistas y contadores de victorias, derrotas y niveles.</span><i class="mono">HTML · CSS · JavaScript</i></a><a class="demo mono" href="https://ahorcadito-minigame.vercel.app" target="_blank" rel="noopener" data-en="Live demo ↗">Ver en vivo ↗</a></li>
             <li><a href="https://github.com/mzapatadevv/library_oop" target="_blank" rel="noopener"><b data-en="Library OOP">Biblioteca OOP</b><span data-en="Books, users and loans modeled with object-oriented design.">Libros, usuarios y préstamos con diseño orientado a objetos.</span><i class="mono">Java</i></a></li>
           </ul>
           <p class="all"><a href="https://github.com/mzapatadevv?tab=repositories" target="_blank" rel="noopener" data-en="All repositories on GitHub ↗">Todos los repositorios en GitHub ↗</a></p>
@@ -241,6 +255,7 @@
           <div><dt>Backend</dt><dd>C# · ASP.NET Core · .NET 9 · Node.js · Express.js · REST APIs · JWT · <span data-en="cookie-based authentication">autenticación con cookies</span></dd></div>
           <div><dt data-en="Databases">Bases de datos</dt><dd>PostgreSQL · MongoDB · MySQL · Entity Framework Core</dd></div>
           <div><dt data-en="Tools">Herramientas</dt><dd>Git · Docker · Swagger · Visual Studio Code · Visual Studio · Android Studio · WSL Ubuntu</dd></div>
+          <div class="soft"><dt data-en="Also worked with">También he trabajado con</dt><dd>Java · Spring Boot · Python · Ruby · Angular</dd></div>
           <div class="soft"><dt data-en="In my current role">En mi rol actual</dt><dd>TypeScript · DynamoDB · AWS (Cognito, SES) · Vitest · Jest · SonarQube</dd></div>
         </dl>
       </div>
@@ -277,10 +292,21 @@
       <h2 class="label mono" data-en="06 — Contact">06 — Contacto</h2>
       <div class="body">
         <p class="statement" data-en="If you are building a team and need a developer who can work on both sides of the stack, let's talk.">Si estás armando un equipo y necesitas a alguien que trabaje en ambos lados del stack, hablemos.</p>
+        <form id="contact-form" class="form" novalidate>
+          <label><span class="mono" data-en="Name">Nombre</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
+          <label><span class="mono" data-en="Email">Correo</span><input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+          <label class="wide"><span class="mono" data-en="Message">Mensaje</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+          <input class="trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="wide send">
+            <button class="btn primary" type="submit" data-en="Send message">Enviar mensaje</button>
+            <p id="form-status" class="mono" role="status" aria-live="polite"></p>
+          </div>
+        </form>
         <ul class="reach">
           <li><span class="mono" data-en="Email">Correo</span><a href="mailto:miguelzj0909@gmail.com">miguelzj0909@gmail.com</a><button id="copy" class="copy mono" data-en="Copy">Copiar</button></li>
           <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/miguel-zapata/" target="_blank" rel="noopener">linkedin.com/in/miguel-zapata ↗</a></li>
           <li><span class="mono">GitHub</span><a href="https://github.com/mzapatadevv" target="_blank" rel="noopener">github.com/mzapatadevv ↗</a></li>
+          <li><span class="mono">Instagram</span><a href="https://www.instagram.com/miguelzj_/" target="_blank" rel="noopener">@miguelzj_ ↗</a></li>
           <li><span class="mono" data-en="Location">Ubicación</span><span>Medellín, Colombia · <span data-en="Open to remote work">Disponible para trabajo remoto</span></span></li>
         </ul>
       </div>

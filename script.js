@@ -47,6 +47,29 @@
     });
   }
 
+  /* ---------- contact form (serverless endpoint /api/send) ---------- */
+  const form = $('#contact-form');
+  const status = $('#form-status');
+  const msg = {
+    es: { sending: 'Enviando…', ok: '¡Mensaje enviado! Te responderé pronto.', bad: 'Revisa los campos del formulario.', err: 'No pude enviar el mensaje. Escríbeme a miguelzj0909@gmail.com.' },
+    en: { sending: 'Sending…', ok: 'Message sent! I will get back to you soon.', bad: 'Please check the form fields.', err: 'I could not send the message. Write to me at miguelzj0909@gmail.com.' }
+  };
+  const say = (key, cls = '') => { status.textContent = msg[current][key]; status.className = 'mono ' + cls; };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); say('bad', 'err'); return; }
+    const btn = $('button[type=submit]', form);
+    const data = Object.fromEntries(new FormData(form));
+    btn.disabled = true; say('sending');
+    try {
+      const res = await fetch('/api/send', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.ok) throw new Error('send failed');
+      form.reset(); say('ok', 'ok');
+    } catch { say('err', 'err'); }
+    finally { btn.disabled = false; }
+  });
+
   /* ---------- copy email ---------- */
   const copy = $('#copy');
   copy.addEventListener('click', async () => {
