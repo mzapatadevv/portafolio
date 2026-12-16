@@ -1,34 +1,35 @@
-# 🚀 Portafolio Personal
+# Portafolio Personal
 
-Mi portafolio de desarrollador, construido con **Pug** y **React**, y publicado automáticamente con **GitHub Pages** mediante GitHub Actions.
+Mi portafolio de desarrollador: sitio estático con hero animado, tarjetas de proyectos que se voltean, experiencia, stack y contacto. Disponible en español e inglés.
 
-![Pug](https://img.shields.io/badge/Pug-A86454?logo=pug&logoColor=white)
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-deploy-222222?logo=github&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-## ✨ Características
+## Características
 
-- Plantilla en Pug compilada a HTML estático
-- Componentes React 18 cargados desde `script.js`
-- Estilos propios en `style.css`
-- Despliegue continuo: cada push a `main` publica el sitio
+- Hero con tipografía gigante y fondo de constelación interactivo
+- Contadores animados y cinta con mi stack
+- Proyectos como tarjetas que se voltean, con filtros por categoría
+- Cambio de idioma ES/EN y botón para reducir el movimiento
+- Sin dependencias ni paso de build
 
-## 🗂️ Estructura
+## Estructura
 
 ```
-src/    index.pug, script.js, style.css
-dist/   Sitio compilado
-.github/workflows/deploy.yml   Publicación en GitHub Pages
+index.html   Contenido
+style.css    Estilos
+script.js    Interacciones y datos de los proyectos
 ```
 
-## ▶️ Cómo ejecutarlo
+## Ejecutarlo
+
+Abre `index.html` en el navegador, o sirve la carpeta:
 
 ```bash
-npm install
-npm run build
+python -m http.server 8123
 ```
-
-Abre `dist/index.html` en el navegador.
 
 ---
 
