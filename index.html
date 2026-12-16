@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel Zapata · Software Developer</title>
+  <meta name="description" content="Software Developer en Medellín, Colombia. APIs, interfaces web y soluciones centradas en el usuario con .NET, React, Angular y Spring Boot.">
+  <meta property="og:title" content="Miguel Zapata · Software Developer">
+  <meta property="og:description" content="Transformo requisitos en soluciones funcionales y eficientes.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='800' text-anchor='middle' fill='%23ff4d2e'%3EMZ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Inicio">MZ</a>
+    <nav aria-label="Secciones">
+      <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="#experiencia" data-es="Experiencia" data-en="Experience">Experiencia</a>
+      <a href="#stack" data-es="Stack" data-en="Stack">Stack</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+    <div class="nav-tools">
+      <button id="lang" class="pill" aria-label="Cambiar idioma">EN</button>
+      <button id="motion" class="pill" aria-pressed="false" data-es="Reducir movimiento" data-en="Reduce motion">Reducir movimiento</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow mono"><span class="dot"></span><span data-es="Disponible · Medellín, Colombia" data-en="Available · Medellín, Colombia">Disponible · Medellín, Colombia</span></p>
+      <h1 class="giant" aria-label="Miguel Zapata">
+        <span class="line"><span>MIGUEL</span></span>
+        <span class="line"><span>ZAPATA<i class="serif">.dev</i></span></span>
+      </h1>
+      <p class="lead" data-es="Desarrollador de software. Convierto requisitos en soluciones funcionales, eficientes y pensadas para quien las usa." data-en="Software developer. I turn requirements into functional, efficient solutions designed around the people who use them.">Desarrollador de software. Convierto requisitos en soluciones funcionales, eficientes y pensadas para quien las usa.</p>
+      <div class="cta">
+        <a class="btn" href="#proyectos" data-es="Ver proyectos" data-en="See projects">Ver proyectos</a>
+        <a class="btn ghost" href="#contacto" data-es="Hablemos" data-en="Let's talk">Hablemos</a>
+      </div>
+      <div class="scroll mono" aria-hidden="true">scroll ↓</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>.NET</span><span>React</span><span>Angular</span><span>Spring Boot</span><span>Node.js</span><span>TypeScript</span><span>SQL</span><span>NoSQL</span><span>Docker</span><span>Azure</span><span>Git</span>
+        <span>.NET</span><span>React</span><span>Angular</span><span>Spring Boot</span><span>Node.js</span><span>TypeScript</span><span>SQL</span><span>NoSQL</span><span>Docker</span><span>Azure</span><span>Git</span>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div><b class="count" data-to="1" data-suffix="+">0</b><span data-es="año de experiencia profesional" data-en="year of professional experience">año de experiencia profesional</span></div>
+      <div><b class="count" data-to="10">0</b><span data-es="proyectos publicados en GitHub" data-en="projects published on GitHub">proyectos publicados en GitHub</span></div>
+      <div><b class="count" data-to="90" data-suffix="%+">0</b><span data-es="de la audiencia bajo control del administrador en mi app web" data-en="of the audience under admin control in my web app">de la audiencia bajo control del administrador en mi app web</span></div>
+      <div><b class="count" data-to="2">0</b><span data-es="formaciones técnicas y tecnológicas" data-en="technical and technologist degrees">formaciones técnicas y tecnológicas</span></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="proyectos" class="projects">
+      <div class="head reveal">
+        <h2 class="mega" data-es="PROYECTOS" data-en="PROJECTS">PROYECTOS</h2>
+        <p data-es="Toca una tarjeta para ver cómo está construida. Desliza para ver más." data-en="Tap a card to see how it's built. Swipe for more.">Toca una tarjeta para ver cómo está construida. Desliza para ver más.</p>
+        <div class="filters" role="tablist">
+          <button class="chip on" data-f="all" data-es="Todos" data-en="All">Todos</button>
+          <button class="chip" data-f="back">Backend</button>
+          <button class="chip" data-f="front">Frontend</button>
+          <button class="chip" data-f="learn" data-es="Aprendizaje" data-en="Learning">Aprendizaje</button>
+        </div>
+      </div>
+      <div class="deck" id="deck"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experiencia" class="exp">
+      <h2 class="mega reveal" data-es="EXPERIENCIA" data-en="EXPERIENCE">EXPERIENCIA</h2>
+      <article class="job reveal">
+        <div class="when mono">10/2023 — 04/2024</div>
+        <div>
+          <h3>Cobelén <i class="serif" data-es="Desarrollador de software" data-en="Software Developer">Desarrollador de software</i></h3>
+          <ul>
+            <li data-es="Desarrollo y mantenimiento de aplicaciones web internas y externas, frontend y backend." data-en="Built and maintained internal and external web applications, frontend and backend.">Desarrollo y mantenimiento de aplicaciones web internas y externas, frontend y backend.</li>
+            <li data-es="Integración de bases de datos relacionales y no relacionales para información institucional y confidencial." data-en="Integrated relational and non-relational databases for institutional and confidential data.">Integración de bases de datos relacionales y no relacionales para información institucional y confidencial.</li>
+            <li data-es="Pruebas funcionales y validaciones de lo implementado, con metodologías ágiles." data-en="Functional testing and validation of delivered work, using agile methodologies.">Pruebas funcionales y validaciones de lo implementado, con metodologías ágiles.</li>
+          </ul>
+          <p class="win" data-es="Logro: app web para descubrir oportunidades de estudio y personalizar la experiencia, con control para administradores de más del 90% de su audiencia." data-en="Achievement: a web app to discover study opportunities and personalize the experience, giving admins control over more than 90% of their audience.">Logro: app web para descubrir oportunidades de estudio y personalizar la experiencia, con control para administradores de más del 90% de su audiencia.</p>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="when mono">2025</div>
+        <div>
+          <h3>SENA <i class="serif" data-es="Tecnólogo en Análisis y Desarrollo de Software" data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</i></h3>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="when mono">2023</div>
+        <div>
+          <h3>Salazar y Herrera <i class="serif" data-es="Técnico en Programación de Software" data-en="Technical Degree in Software Programming">Técnico en Programación de Software</i></h3>
+        </div>
+      </article>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="stack">
+      <h2 class="mega reveal" data-es="STACK" data-en="STACK">STACK</h2>
+      <div class="cols reveal">
+        <div><h4 class="mono">Backend</h4><p>.NET · C# · Spring Boot · Java · Node.js · Express</p></div>
+        <div><h4 class="mono">Frontend</h4><p>React · Angular · TypeScript · JavaScript · HTML · CSS</p></div>
+        <div><h4 class="mono" data-es="Datos" data-en="Data">Datos</h4><p>SQL · MySQL · NoSQL · DynamoDB</p></div>
+        <div><h4 class="mono">DevOps</h4><p>Git · GitHub · Docker · Azure · CI/CD</p></div>
+      </div>
+      <p class="soft reveal" data-es="Y además: pensamiento analítico, resolución de problemas, trabajo en equipo y sentido de urgencia." data-en="Also: analytical thinking, problem solving, teamwork and a sense of urgency.">Y además: pensamiento analítico, resolución de problemas, trabajo en equipo y sentido de urgencia.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacto" class="contact">
+      <h2 class="mega reveal" data-es="HABLEMOS" data-en="LET'S TALK">HABLEMOS</h2>
+      <p class="lead reveal" data-es="¿Tienes un proyecto, una vacante o una idea? Escríbeme." data-en="Got a project, an opening or an idea? Write to me.">¿Tienes un proyecto, una vacante o una idea? Escríbeme.</p>
+      <div class="links reveal">
+        <button id="copy" class="btn" data-es="Copiar correo" data-en="Copy email">Copiar correo</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/miguel-zapata/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/mzapatadevv" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="mono mail">miguelzj0909@gmail.com</p>
+    </section>
+  </main>
+
+  <footer class="foot mono">© 2026 Miguel Zapata Jiménez · Medellín, Colombia</footer>
+  <script src="script.js"></script>
+</body>
+</html>
