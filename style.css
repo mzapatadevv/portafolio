@@ -268,6 +268,20 @@ html.lenis,html.lenis body{height:auto}
 .badges li a::after{content:"↗";color:var(--mute)}
 .badges li a:hover{color:var(--accent);padding-left:6px}
 
+/* entity icons + scholarship */
+.ico{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--accent);transition:.3s}
+.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ico.sm{width:34px;height:34px;border-radius:10px}.ico.sm svg{width:18px;height:18px}
+.cert:hover .ico,.edu li:hover .ico{border-color:var(--accent);box-shadow:0 0 22px -4px color-mix(in srgb,var(--accent) 55%,transparent)}
+.chead{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.chead .issuer{margin:0}
+.grant{display:inline-flex;align-items:center;gap:12px;margin:2px 0 14px;padding:6px 16px 6px 6px;border:1px solid color-mix(in srgb,var(--p) 45%,var(--line));border-radius:99px;background:color-mix(in srgb,var(--p) 8%,transparent);color:var(--ink)!important;max-width:none!important}
+.grant .ico{color:var(--p);border-color:color-mix(in srgb,var(--p) 40%,var(--line))}
+.cert .items.two{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.edu li.has-ico{flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:16px}
+.edu .et{flex:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}
+@media (max-width:700px){.cert .items.two{grid-template-columns:1fr}}
+
 /* command menu */
 .palette{margin:14vh auto auto;width:min(620px,92vw);padding:0;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--bg2) 94%,transparent);backdrop-filter:blur(18px);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}
 .palette::backdrop{background:rgba(5,5,7,.64);backdrop-filter:blur(6px)}

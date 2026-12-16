@@ -33,6 +33,16 @@
 <body>
   <a class="skip" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
   <div class="progress" aria-hidden="true"></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-claude" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></symbol>
+      <symbol id="i-ibm" viewBox="0 0 24 24"><path d="M4 7h16M4 11h16M4 15h16M4 19h10"/></symbol>
+      <symbol id="i-eafit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8h6M9 12h5M9 16h6M9 8v8"/></symbol>
+      <symbol id="i-comfama" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></symbol>
+      <symbol id="i-sena" viewBox="0 0 24 24"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><path d="M14.5 9.5c-.6-.8-1.5-1.2-2.5-1.2-1.4 0-2.4.7-2.4 1.8 0 2.6 5 1.2 5 3.9 0 1.1-1.1 1.8-2.6 1.8-1.1 0-2-.4-2.6-1.2"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h10"/></symbol>
+    </defs>
+  </svg>
 
   <header class="top">
     <a href="#inicio" class="mark" aria-label="Miguel Zapata, inicio">mz<span>.</span></a>
@@ -282,8 +292,8 @@
         <div class="edu">
           <h3 class="mono" data-en="Degrees">Títulos</h3>
           <ul>
-            <li><b data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</b><span data-en="SENA · 2024 — 2026 · Degree awarded in December 2026">SENA · 2024 — 2026 · Título otorgado en diciembre de 2026</span></li>
-            <li><b data-en="Technical Degree in Software Programming">Técnico en Programación de Software</b><span>Institución Universitaria Salazar y Herrera · 2023</span></li>
+            <li class="has-ico"><span class="ico sm"><svg aria-hidden="true"><use href="#i-sena"/></svg></span><div class="et"><b data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</b><span data-en="SENA · 2024 — 2026 · Degree awarded in December 2026">SENA · 2024 — 2026 · Título otorgado en diciembre de 2026</span></div></li>
+            <li class="has-ico"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span><div class="et"><b data-en="Technical Degree in Software Programming">Técnico en Programación de Software</b><span>Institución Universitaria Salazar y Herrera · 2023</span></div></li>
           </ul>
         </div>
         <div class="edu">
@@ -302,7 +312,7 @@
       <div class="body">
         <div class="certs">
           <article class="cert wide">
-            <p class="issuer mono">Anthropic · Claude Academy</p>
+            <div class="chead"><span class="ico"><svg aria-hidden="true"><use href="#i-claude"/></svg></span><p class="issuer mono">Anthropic · Claude Academy</p></div>
             <div class="bignum"><b class="count" data-to="16">16</b><span class="mono" data-en="verifiable badges">insignias verificables</span></div>
             <p data-en="Training in AI-assisted development: Claude Code, the Claude API, Model Context Protocol, Agent Skills, subagents and Claude on Google Cloud's Vertex AI. Every badge has its own verification link.">Formación en desarrollo con IA: Claude Code, la API de Claude, Model Context Protocol, Agent Skills, subagentes y Claude en Vertex AI de Google Cloud. Cada insignia tiene su propio enlace de verificación.</p>
             <details class="badges">
@@ -328,30 +338,23 @@
             </details>
           </article>
 
-          <article class="cert">
-            <p class="issuer mono">IBM Skills Network · Coursera</p>
-            <h3>Prompt Engineering for Generative AI: Build Better AI Prompts</h3>
-            <ul class="items">
-              <li><span data-en="Completed in December 2025">Completado en diciembre de 2025</span><a href="https://coursera.org/verify/26T0OH8L7WH9" target="_blank" rel="noopener" data-en="Verify ↗">Verificar ↗</a></li>
-            </ul>
-          </article>
-
-          <article class="cert">
-            <p class="issuer mono" data-en="Universidad EAFIT · NODO">Universidad EAFIT · NODO</p>
-            <h3 data-en="Web Development">Desarrollo Web</h3>
-            <ul class="items">
+          <article class="cert wide">
+            <div class="chead"><span class="ico"><svg aria-hidden="true"><use href="#i-eafit"/></svg></span><p class="issuer mono">Universidad EAFIT · NODO</p></div>
+            <h3 data-en="Specialized web development courses">Cursos especializados de desarrollo web</h3>
+            <p class="grant"><span class="ico sm"><svg aria-hidden="true"><use href="#i-comfama"/></svg></span><span data-en="Scholarship holder from Comfama, through its alliance with NODO EAFIT.">Becado por Comfama, en alianza con NODO EAFIT.</span></p>
+            <ul class="items two">
               <li><b data-en="Web Development: Backend">Desarrollo Web: Backend</b><span data-en="182 hours · December 2024">182 horas · diciembre 2024</span></li>
               <li><b data-en="Web Development: Frontend">Desarrollo Web: Frontend</b><span data-en="182 hours · December 2024">182 horas · diciembre 2024</span></li>
+              <li><b data-en="Web Development, Part 1">Desarrollo Web, Parte 1</b><span data-en="364 hours · December 2024">364 horas · diciembre 2024</span></li>
+              <li><b data-en="Web Development, Part 2">Desarrollo Web, Parte 2</b><span data-en="364 hours · July 2025">364 horas · julio 2025</span></li>
             </ul>
           </article>
 
           <article class="cert wide">
-            <p class="issuer mono">SENA</p>
-            <h3 data-en="Complementary courses">Cursos complementarios</h3>
+            <div class="chead"><span class="ico"><svg aria-hidden="true"><use href="#i-ibm"/></svg></span><p class="issuer mono">IBM Skills Network · Coursera</p></div>
+            <h3>Prompt Engineering for Generative AI: Build Better AI Prompts</h3>
             <ul class="items">
-              <li><b data-en="Implementing NoSQL databases">Implementación de bases de datos NoSQL</b><span data-en="48 hours · April 2026">48 horas · abril 2026</span></li>
-              <li><b data-en="Intermediate English, levels 1 and 2">Inglés intermedio, niveles 1 y 2</b><span data-en="48 hours each · October and December 2025">48 horas cada uno · octubre y diciembre 2025</span></li>
-              <li><b data-en="Bilingualism Week: English on Top">Semana de bilingüismo: English on Top</b><span data-en="4 hours · November 2024">4 horas · noviembre 2024</span></li>
+              <li><span data-en="Completed in December 2025">Completado en diciembre de 2025</span><a href="https://coursera.org/verify/26T0OH8L7WH9" target="_blank" rel="noopener" data-en="Verify ↗">Verificar ↗</a></li>
             </ul>
           </article>
         </div>
