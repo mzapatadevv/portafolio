@@ -22,8 +22,11 @@
   <link rel="stylesheet" href="style.css">
   <script>
     // Hide animated elements only when the motion libraries can run; always fall back to visible content.
+    // Motion follows the system setting unless the visitor chose otherwise (footer button or Ctrl K).
     (function(){var d=document.documentElement;d.classList.add('js');
-      if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('anim');setTimeout(function(){d.classList.remove('anim')},4000);}})();
+      var r;try{var m=localStorage.getItem('motion');r=m?m==='off':matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){r=matchMedia('(prefers-reduced-motion: reduce)').matches}
+      window.__reduced=r;
+      if(r){d.classList.add('rm')}else{d.classList.add('anim');setTimeout(function(){d.classList.remove('anim')},4000);}})();
   </script>
   <link rel="modulepreload" href="vendor/hero3d.js">
   <script type="application/ld+json">
@@ -46,7 +49,7 @@
       <a href="#contacto" data-en="Contact">Contacto</a>
     </nav>
     <div class="tools">
-      <button id="cmdk" class="lang" aria-haspopup="dialog" aria-label="Command menu / Menú de comandos"><span class="k-desk mono">Ctrl K</span><span class="k-mob mono" data-en="Menu">Menú</span></button>
+      <button id="cmdk" class="lang" aria-haspopup="dialog" title="Menú de comandos · Command menu" aria-label="Command menu / Menú de comandos"><span class="k-desk mono">Ctrl K</span><span class="k-mob mono" data-en="Menu">Menú</span></button>
       <button id="lang" class="lang" aria-label="Switch language / Cambiar idioma"><b>ES</b> / EN</button>
     </div>
   </header>
@@ -283,7 +286,7 @@
           <h3 class="mono" data-en="Degrees">Títulos</h3>
           <ul>
             <li class="has-ico"><span class="ico sm logo"><img src="img/sena.png" alt="" width="26" height="26" loading="lazy"></span><div class="et"><b data-en="Technologist in Software Analysis and Development">Tecnólogo en Análisis y Desarrollo de Software</b><span data-en="SENA · 2024 — 2026 · Degree awarded in December 2026">SENA · 2024 — 2026 · Título otorgado en diciembre de 2026</span></div></li>
-            <li class="has-ico"><span class="ico sm logo"><img src="img/iush.png" alt="" width="26" height="26" loading="lazy"></span><div class="et"><b data-en="Technical Degree in Software Programming">Técnico en Programación de Software</b><span>Institución Universitaria Salazar y Herrera · 2023</span></div></li>
+            <li class="has-ico"><span class="ico sm logo wordmark"><img src="img/iush.png" alt="" width="37" height="26" loading="lazy"></span><div class="et"><b data-en="Technical Degree in Software Programming">Técnico en Programación de Software</b><span>Institución Universitaria Salazar y Herrera · 2023</span></div></li>
           </ul>
         </div>
         <div class="edu">
@@ -379,6 +382,7 @@
 
   <footer class="foot mono">
     <span>© 2026 Miguel Zapata Jiménez</span>
+    <button id="motion" type="button"></button>
     <a href="#inicio" data-en="Back to top ↑">Volver arriba ↑</a>
   </footer>
   <dialog id="palette" class="palette" aria-label="Menú de comandos">
