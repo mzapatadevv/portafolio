@@ -200,11 +200,11 @@ html.lenis,html.lenis body{height:auto}
   .principles>div,.form{grid-template-columns:1fr}
   .stack>div,.reach li{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .hero-3d{opacity:1}
-}
+html.rm{scroll-behavior:auto}
+.rm *,.rm *::before,.rm *::after{animation:none!important;transition:none!important}
+.rm .hero-3d{opacity:1}
+.foot button{color:inherit;text-transform:none;letter-spacing:.02em;border-bottom:1px solid var(--line);padding-bottom:1px}
+.foot button:hover{color:var(--accent);border-color:var(--accent)}
 @media (max-width:860px){.hero-3d{width:110vw;right:-30vw;opacity:.55}.hero-3d.ready{opacity:.55}}
 
 /* header tools + command menu button */

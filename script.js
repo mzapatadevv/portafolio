@@ -2,7 +2,9 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const root = document.documentElement;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // set in <head>: system preference unless the visitor overrode it
+  const reduced = window.__reduced ?? matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const toggleMotion = () => { try { localStorage.setItem('motion', reduced ? 'on' : 'off'); } catch {} location.reload(); };
   const fine = matchMedia('(pointer:fine)').matches;
   const hasLibs = !reduced && window.gsap && window.ScrollTrigger && window.SplitText && window.Lenis;
   if (!hasLibs) root.classList.remove('anim');
@@ -45,6 +47,12 @@
     es: { ph: 'Ir a una sección o ejecutar una acción…', label: 'Menú de comandos', none: 'Sin resultados' },
     en: { ph: 'Jump to a section or run an action…', label: 'Command menu', none: 'No results' }
   };
+  const motionBtn = $('#motion');
+  const motionText = {
+    es: { off: 'Animaciones desactivadas · Activar', on: 'Animaciones activadas · Desactivar' },
+    en: { off: 'Animations off · Turn on', on: 'Animations on · Turn off' }
+  };
+  motionBtn.addEventListener('click', toggleMotion);
   let splits = [];
   let current = 'es';
   try { current = localStorage.getItem('lang') || ((navigator.language || '').startsWith('en') ? 'en' : 'es'); } catch {}
@@ -55,6 +63,7 @@
     items.forEach(el => { el.textContent = el.dataset[lang]; });
     langBtn.innerHTML = lang === 'es' ? '<b>ES</b> / EN' : 'ES / <b>EN</b>';
     palQ.placeholder = palText[lang].ph; pal.setAttribute('aria-label', palText[lang].label);
+    motionBtn.textContent = motionText[lang][reduced ? 'off' : 'on'];
     try { localStorage.setItem('lang', lang); } catch {}
     if (hasLibs) { splitStatements(false); ScrollTrigger.refresh(); }
   };
@@ -132,6 +141,7 @@
     { es: 'Certificaciones', en: 'Certifications', hint: '06', run: () => go('#certificaciones') },
     { es: 'Contacto', en: 'Contact', hint: '07', run: () => go('#contacto') },
     { es: 'Cambiar idioma a inglés / español', en: 'Switch language to Spanish / English', hint: 'ES / EN', k: 'idioma language', run: toggleLang },
+    { get es() { return reduced ? 'Activar animaciones' : 'Desactivar animaciones'; }, get en() { return reduced ? 'Turn animations on' : 'Turn animations off'; }, hint: 'FX', k: 'movimiento motion animaciones animations', run: toggleMotion },
     { es: 'Copiar mi correo', en: 'Copy my email', hint: '↵', k: 'email correo mail', run: copyEmail },
     { es: 'Enviar un correo', en: 'Send an email', hint: 'mailto', k: 'email correo mail', run: () => { location.href = 'mailto:miguelzj0909@gmail.com'; } },
     { es: 'Abrir LinkedIn', en: 'Open LinkedIn', hint: '↗', run: () => open('https://www.linkedin.com/in/miguel-zapata/') },
